@@ -8,7 +8,7 @@ Welcome to the cognixia wiki!
 * Creating issues
 * Creating pull requests
 
-Create a GitHub issue for devops learning update the learning in your text file and keep updating the progress
+1. Create a GitHub issue for devops learning update the learning in your text file and keep updating the progress
 * Click on issues tab and click on new issue
 * Create a title and leave a comment in the comment box and then click Submit new issue
 
