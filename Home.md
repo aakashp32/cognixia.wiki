@@ -35,7 +35,7 @@ Welcome to the cognixia wiki!
 * git pull - will merge any pulled commits into the branch you are currently working on.
 * git fetch - will gather any commits from the target branch that do not exist in the current branch you working on.
 
-Things I learned in Jenkins:
+6. Things I learned in Jenkins:
 * Matrix-based security
 * Project-based Matrix Authorization Strategy
 * Discarding old builds
